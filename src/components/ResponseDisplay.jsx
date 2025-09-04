@@ -54,7 +54,7 @@ export default function ResponseDisplay({ responses, isLoading, selectedModels }
     <div className="space-y-6">
       <h2 className="text-2xl font-bold text-foreground">Model Responses</h2>
       
-      <div className="grid gap-6">
+      <div className="grid grid-cols-1 xl:grid-cols-2 gap-6">
         {selectedModels.map((modelId) => {
           const response = responses[modelId];
           const isModelLoading = isLoading && !response;

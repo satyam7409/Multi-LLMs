@@ -111,23 +111,26 @@ export default function Index() {
         </div>
 
         {/* Main Content */}
-        <div className="grid lg:grid-cols-3 gap-8">
-          {/* Left Column - Model Selection */}
-          <div className="lg:col-span-1">
+        <div className="space-y-8">
+          {/* Model Selection Section */}
+          <div className="w-full">
             <ModelSelector 
               selectedModels={selectedModels}
               onModelToggle={handleModelToggle}
             />
           </div>
 
-          {/* Right Column - Prompt and Responses */}
-          <div className="lg:col-span-2 space-y-8">
+          {/* Prompt Input Section */}
+          <div className="w-full">
             <PromptInput 
               onSubmit={handlePromptSubmit}
               isLoading={isLoading}
               selectedModels={selectedModels}
             />
-            
+          </div>
+          
+          {/* Responses Section */}
+          <div className="w-full">
             <ResponseDisplay 
               responses={responses}
               isLoading={isLoading}
